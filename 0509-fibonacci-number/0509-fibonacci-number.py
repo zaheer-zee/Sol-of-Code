@@ -1,11 +1,23 @@
 class Solution:
     def fib(self, n: int) -> int:
-        if n == 0:
-            return 0
-        if n == 1 or n == 2:
-            return 1
+        dp = [0]*(n+1)
+        def tip(n):
+            if n <= 1:
+                return n
 
-        return self.fib(n-1) + self.fib(n-2)
+            if dp[n] != 0:
+                return dp[n]
+
+            dp[n] = tip(n-1) + tip(n-2)
+
+            return dp[n]
+        return tip(n)
+        # if n == 0:
+        #     return 0
+        # if n == 1 or n == 2:
+        #     return 1
+
+        # return self.fib(n-1) + self.fib(n-2)
 
         # num1 = 0
         # num2 = 1
