@@ -1,14 +1,18 @@
 class Solution:
     def climbStairs(self, n: int) -> int:
-        if n <= 2:
-            return n
+        dp = {}
 
-        prev2 = 1
-        prev1 = 2
+        def tip(n):
+            if n <= 2:
+                return n
 
-        for i in range(3, n + 1):
-            current = prev1 + prev2
-            prev2 = prev1
-            prev1 = current
+            if n in dp:
+                return dp[n]
 
-        return prev1
+            dp[n] = tip(n-1) + tip(n-2)
+
+            return dp[n]
+
+        return tip(n)
+
+
