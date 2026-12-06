@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0300-longest-increasing-subsequence) |
 | [0414-third-maximum-number](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0414-third-maximum-number) |
+| [0416-partition-equal-subset-sum](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0416-partition-equal-subset-sum) |
 | [0912-sort-an-array](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0912-sort-an-array) |
 | [0948-bag-of-tokens](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0948-bag-of-tokens) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/zaheer-zee/Sol-of-Code/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0300-longest-increasing-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -405,4 +407,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0300-longest-increasing-subsequence) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/zaheer-zee/Sol-of-Code/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
